@@ -43,6 +43,24 @@ The Online Shoppers Purchasing Intention dataset contains information about 12,3
 | Administrative | Integer | Number of administrative  pages (account, login,  checkout) visited in the session |
 | Administrative_Duration | Numeric (seconds) | Total time spent on administrative pages |
 | Informational | Integer | Number of informational pages (about, contact, policies) visited |
+| Informational_Duration | Numeric (seconds) | Total time spent on informational pages |
+| ProductRelated | Integer | Number of product pages visited |
+| ProductRelated_Duration | Numeric (seconds) | Total time spent on product pages |
+| BounceRates | Numeric (0 - 0.2) | Google Analytics: average share of visitors who entered on the pages visited and left without another request |
+| ExitRates | Numeric (0 - 0.2) | Google Analytics: average share of pageviews of the pages visited that were the last in a session |
+| PageValues | Numeric | Google Analytics: average value of the pages visited, based on pages viewed before completed transactions |
+| SpecialDay | Numeric (0 - 1) | Closeness of the visit date to a special day such as Mother’s Day | 
+| Month | Categorical (10 values) | Month of the visit; January and April are absent |
+| OperatingSystems | Categorical (integer code) | Visitor’s operating system, anonymised |
+| Browser | Categorical (integer code) | Visitor’s browser, anonymised |
+| Region | Categorical (integer code, 1–9) | Visitor’s region, anonymised |
+| TrafficType | Categorical (integer code) | Source that brought the visitor (banner, SMS), anonymised |
+| VisitorType | Categorical | Returning visitor, new visitor |
+| Weekend | Boolean | Whether the visit was on a weekend |
+| Revenue | Boolean (target) | Whether the session ended in a purchase |
+
+
+ 
 
 
 Acknowledgments
