@@ -13,9 +13,9 @@ The potential impact of this project is that a business can better understand it
 
 
 ## Team Members
-James Famodimu
-Matthew Olivo 
-Jennifer Helguera
+- James Famodimu
+- Matthew Olivo 
+- Jennifer Helguera
 
 ## Methods Used
 - Descriptive Statistics
